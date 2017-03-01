@@ -12,5 +12,5 @@ Click "Create new branch". After a moment you should see something like this.
 This intends to show the point in time where your branch was created. It should show also the differences between your branch and the comparing one (usually you want to compare with master). 
 You have now a local branch. Clicking on "Publish" should upload it to GitHub and make it remote.
 
-After that, you can select the branch you're working on and [commit changes](https://github.com/JuanFerrer/Pool/wiki/How-to-commit-changes#commit-changes) to that branch.
+After that, you can select the branch you're working on and [commit changes](https://github.com/JuanFerrer/Pool/wiki/How-to-commit-changes#How-to-commit-changes) to that branch.
 ![](https://github.com/JuanFerrer/Pool/blob/master/Documentation/Media/NewBranch04.JPG)
